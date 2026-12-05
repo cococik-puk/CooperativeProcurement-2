@@ -1,6 +1,3 @@
-﻿using System;
-using System.Collections.Generic;
-
 namespace CooperativeProcurement.Core.Models
 {
     public class PurchaseOrder

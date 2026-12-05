@@ -1,6 +1,3 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Threading.Tasks;
 using CooperativeProcurement.Core.Interfaces;
 using CooperativeProcurement.Core.Models;
 

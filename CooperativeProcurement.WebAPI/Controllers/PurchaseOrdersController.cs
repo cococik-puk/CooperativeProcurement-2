@@ -1,9 +1,7 @@
-﻿using Microsoft.AspNetCore.Mvc;
-using System;
-using System.Threading.Tasks;
 using CooperativeProcurement.Core.Models;
 using CooperativeProcurement.Core.Services;
 using CooperativeProcurement.WebAPI.Requests;
+using Microsoft.AspNetCore.Mvc;
 
 namespace CooperativeProcurement.WebAPI.Controllers
 {
@@ -13,7 +11,7 @@ namespace CooperativeProcurement.WebAPI.Controllers
     {
         private readonly PurchaseOrderService _service;
 
-        // В ASP.NET Core сервисы передаются через конструктор. 
+        // В ASP.NET Core сервисы передаются через конструктор.
         // Пока оставим так (настройку DI мы сделаем в Program.cs).
         public PurchaseOrdersController(PurchaseOrderService service)
         {

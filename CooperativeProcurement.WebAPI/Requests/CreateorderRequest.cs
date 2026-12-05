@@ -1,4 +1,3 @@
-﻿using System.Collections.Generic;
 using CooperativeProcurement.Core.Models;
 
 namespace CooperativeProcurement.WebAPI.Requests
